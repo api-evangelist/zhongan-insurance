@@ -76,21 +76,23 @@ Everything profiled for ZhongAn Insurance is published on APIs.io rather than in
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Zhongan Insurance Domain Security](https://apis.io/security/zhongan-insurance/zhongan-insurance-domain-security/)
+- [ZhongAn Insurance Domain Security](https://apis.io/security/zhongan-insurance/zhongan-insurance-domain-security/)
+- [ZhongAn Insurance Vulnerability Disclosure](https://apis.io/security/zhongan-insurance/zhongan-insurance-vulnerability-disclosure/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.zhongan.com)
+- [Trust centre](https://www.zhongan.com/investor/trust)
 
 ## API Evangelist rating
 
-**Kin Score 5.0** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 4.2** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -124,8 +126,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.3** — Insurance
+**Regulatory alignment 0.0** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zhongan-insurance/](https://apis.io/providers/zhongan-insurance/).
 
